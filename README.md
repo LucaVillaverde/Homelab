@@ -2,7 +2,7 @@
 
 Documentación técnica completa del diseño, despliegue, aseguramiento y operación de un servidor **Homelab** sobre hardware reutilizado. El proyecto aplica principios de administración de sistemas Linux, segmentación de redes, defensa en profundidad, observabilidad centralizada y recuperación ante desastres (*Disaster Recovery*).
 
-📄 **[Ver Documentación Técnica Completa (HomeLab.pdf)](./HomeLab.pdf)** *(31 páginas con diagramas, reglas de firewall, capturas y procedimientos de restauración)*.
+📄 **[Ver Documentación Técnica Completa (HomeLab.pdf)](./HomeLab.pdf)** *(35 páginas con diagramas, reglas de firewall, capturas y procedimientos de restauración)*.
 
 ---
 
